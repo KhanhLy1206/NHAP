@@ -1,0 +1,193 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = WebApplication1
+build_property.RootNamespace = WebApplication1
+build_property.ProjectDir = /Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/BaiDoXe/ChiTiet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvQmFpRG9YZS9DaGlUaWV0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/BaiDoXe/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvQmFpRG9YZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/BaiDoXe/_BaiXeTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvQmFpRG9YZS9fQmFpWGVUYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/Dashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvRGFzaGJvYXJkL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/DoanhThu/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvRG9hbmhUaHUvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/HoaHong/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvSG9hSG9uZy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/KhieuNai/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvS2hpZXVOYWkvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/NguoiDung/ChiTiet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvTmd1b2lEdW5nL0NoaVRpZXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/NguoiDung/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvTmd1b2lEdW5nL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/Shared/_AdminLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvU2hhcmVkL19BZG1pbkxheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Admin/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQWRtaW4vVmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Customer/Views/Home/Bookings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQ3VzdG9tZXIvVmlld3MvSG9tZS9Cb29raW5ncy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Customer/Views/Home/Chat.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQ3VzdG9tZXIvVmlld3MvSG9tZS9DaGF0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Customer/Views/Home/Complaints.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQ3VzdG9tZXIvVmlld3MvSG9tZS9Db21wbGFpbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Customer/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQ3VzdG9tZXIvVmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Customer/Views/Home/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQ3VzdG9tZXIvVmlld3MvSG9tZS9Qcm9maWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Customer/Views/Home/Search.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQ3VzdG9tZXIvVmlld3MvSG9tZS9TZWFyY2guY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Customer/Views/Home/Vehicles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQ3VzdG9tZXIvVmlld3MvSG9tZS9WZWhpY2xlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Customer/Views/Shared/_CustomerLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQ3VzdG9tZXIvVmlld3MvU2hhcmVkL19DdXN0b21lckxheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Customer/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvQ3VzdG9tZXIvVmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/BaiXe/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvQmFpWGUvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/Chat/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvQ2hhdC9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/Gia/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvR2lhL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/Profile/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvUHJvZmlsZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/Shared/_OwnerLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvU2hhcmVkL19Pd25lckxheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/SoDo/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvU29Eby9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/ThietBi/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvVGhpZXRCaS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/ThongKe/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvVGhvbmdLZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Areas/Owner/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXMvT3duZXIvVmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/Account/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9BY2Nlc3NEZW5pZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9Mb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9SZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/Account/RegisterOwner.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQWNjb3VudC9SZWdpc3Rlck93bmVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/khanhly/Documents/KI6/CSHARP/CUOIKY/WebApplication1/WebApplication1/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-4ak7nacacg
